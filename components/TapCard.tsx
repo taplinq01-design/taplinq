@@ -24,16 +24,19 @@ function QrArt({ size = 21 }: { size?: number }) {
   );
 }
 
-export function TapCard({ className = '' }: { className?: string }) {
+export function TapCard({ className = '', cardId }: { className?: string; cardId?: string }) {
   return (
     <div className={`tap-card ${className}`} aria-hidden="true">
       <div className="tap-card__shine" />
       <div className="tap-card__top">
         <Logo height={22} />
-        <span className="tap-card__nfc">
-          <i />
-          <i />
-          <i />
+        <span className="tap-card__right">
+          {cardId && <span className="tap-card__id">{cardId.toUpperCase()}</span>}
+          <span className="tap-card__nfc">
+            <i />
+            <i />
+            <i />
+          </span>
         </span>
       </div>
       <div className="tap-card__body">

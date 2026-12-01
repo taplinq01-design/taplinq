@@ -5,7 +5,8 @@ customers straight to a Google review page.
 
 - `/`: landing page
 - `/r1`, `/r2`, … : **card links**, printed on QR codes and written to NFC chips
-- `/coming-soon`: shown for cards that aren't sold/assigned yet
+- `/coming-soon`: shown for cards that aren't sold/assigned yet. It shows the card's number
+  (e.g. **R7**) on the card picture, so tapping an unassigned NFC card tells you which one it is
 - Any other unknown page shows a branded 404
 
 ## How the card links work

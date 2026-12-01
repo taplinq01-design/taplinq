@@ -505,6 +505,23 @@ html.js [data-reveal].is-in {
     background-position: -40% 0;
   }
 }
+/* Card number (R1, R2 …) shown on the coming-soon page so staff know which card was tapped */
+.tap-card__right {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--w) * 0.035);
+}
+.tap-card__id {
+  font-family: var(--display);
+  font-size: calc(var(--w) * 0.075);
+  line-height: 1;
+  letter-spacing: 0.02em;
+  color: #0a1322;
+  background: #9ff7e6;
+  padding: calc(var(--w) * 0.014) calc(var(--w) * 0.03);
+  border-radius: 999px;
+  box-shadow: 0 0 18px rgba(25, 211, 181, 0.45);
+}
 .tap-card__top {
   display: flex;
   justify-content: space-between;
@@ -1559,6 +1576,8 @@ html.js [data-reveal].is-in {
   z-index: -1;
 }
 .status-page__inner {
+  width: 100%;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1603,7 +1622,7 @@ html.js [data-reveal].is-in {
   color: transparent;
 }
 .status-page__title {
-  font-size: clamp(1.7rem, 6vw, 2.3rem);
+  font-size: clamp(1.5rem, 7.5vw, 2.3rem);
   font-weight: 500;
   letter-spacing: 0;
   line-height: 1.15;

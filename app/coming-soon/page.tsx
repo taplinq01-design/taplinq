@@ -1,11 +1,9 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { Suspense } from 'react';
 import { Aurora } from '@/components/Aurora';
 import { ArrowRight } from '@/components/Icons';
 import { Logo } from '@/components/Logo';
 import { TapCard } from '@/components/TapCard';
-import { CardId } from './CardId';
 
 export const metadata: Metadata = {
   title: 'Card ready to be activated',
@@ -13,7 +11,17 @@ export const metadata: Metadata = {
   robots: { index: false, follow: true },
 };
 
-export default function ComingSoon() {
+type Props = { searchParams: Promise<{ card?: string | string[] }> };
+
+/**
+ * Unsold cards land here as /coming-soon?card=r3 (added by proxy.ts).
+ * The card number is printed on the illustration so staff can tell which NFC card was tapped.
+ */
+export default async function ComingSoon({ searchParams }: Props) {
+  const raw = (await searchParams).card;
+  const value = Array.isArray(raw) ? raw[0] : raw;
+  const card = value && /^r\d{1,5}$/i.test(value) ? value.toUpperCase() : undefined;
+
   return (
     <main className="status-page">
       <Aurora />
@@ -22,11 +30,9 @@ export default function ComingSoon() {
           <Logo height={34} animated />
         </Link>
         <div className="status-page__card">
-          <TapCard />
+          <TapCard cardId={card} />
         </div>
-        <Suspense fallback={null}>
-          <CardId />
-        </Suspense>
+        {card && <p className="status-page__chip">Card {card}</p>}
         <h1 className="status-page__title">
           This Taplinq card is ready to be <span className="accent">activated</span>
         </h1>
