@@ -1,6 +1,6 @@
 {
   "r1": { "destination": null, "business": null, "assignedOn": null },
-  "r2": { "destination": null, "business": null, "assignedOn": null },
+  "r2": { "destination": "https://search.google.com/local/writereview?placeid=ChIJca01QeDP5zsRGwYq6KhX5Ws", "business": "Restaurant review page (name not given)", "assignedOn": "2026-12-07" },
   "r3": { "destination": null, "business": null, "assignedOn": null },
   "r4": { "destination": null, "business": null, "assignedOn": null },
   "r5": { "destination": null, "business": null, "assignedOn": null },
