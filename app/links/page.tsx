@@ -69,19 +69,23 @@ export default function LinksPage() {
 
         {/* ---------- Main links ---------- */}
         <nav className={s.links} aria-label="Taplinq links">
-          <a className={`${s.link} ${s.linkPrimary}`} href="/">
+          <a className={`${s.link} ${s.linkPrimary}`} href="/links/taplinq.vcf" type="text/vcard">
             <span className={s.linkIcon}>
               <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                <circle cx="12" cy="12" r="9" />
-                <path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3Z" />
+                <rect x="2" y="3" width="20" height="18" rx="3" />
+                <circle cx="12" cy="9" r="2.5" />
+                <path d="M7 17v-1a5 5 0 0 1 10 0v1" />
               </svg>
             </span>
             <span className={s.linkText}>
-              <strong>Visit our website</strong>
-              <small>See how Taplinq works</small>
+              <strong>Save our contact</strong>
+              <small>Add Taplinq to your phone</small>
             </span>
-            <ArrowRight size={16} className={s.linkArrow} />
+            <svg className={s.linkArrow} viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" />
+            </svg>
           </a>
+          <p className={s.hint}>Open the contact file, then tap Create New Contact or Add to Contacts.</p>
 
           <a
             className={`${s.link} ${s.linkWhatsapp}`}
@@ -95,6 +99,33 @@ export default function LinksPage() {
             <span className={s.linkText}>
               <strong>Chat on WhatsApp</strong>
               <small>{WHATSAPP_DISPLAY}</small>
+            </span>
+            <ArrowRight size={16} className={s.linkArrow} />
+          </a>
+
+          <a className={s.link} href={`tel:+${WHATSAPP_NUMBER}`}>
+            <span className={s.linkIcon}>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M5 3h3l2 5-2.5 1.5a11 11 0 0 0 7 7L16 14l5 2v3a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2Z" />
+              </svg>
+            </span>
+            <span className={s.linkText}>
+              <strong>Call us</strong>
+              <small>{WHATSAPP_DISPLAY}</small>
+            </span>
+            <ArrowRight size={16} className={s.linkArrow} />
+          </a>
+
+          <a className={s.link} href="/">
+            <span className={s.linkIcon}>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3Z" />
+              </svg>
+            </span>
+            <span className={s.linkText}>
+              <strong>Visit our website</strong>
+              <small>See how Taplinq works</small>
             </span>
             <ArrowRight size={16} className={s.linkArrow} />
           </a>

@@ -1,0 +1,236 @@
+/* Styles for /b1 only (Beyond Boba business card). Based on the design supplied for Beyond Boba. */
+
+.page {
+  min-height: 100svh;
+  background: #080808;
+  color: #151515;
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 16px 12px calc(16px + env(safe-area-inset-bottom));
+  line-height: 1.4;
+}
+
+.card {
+  width: 100%;
+  max-width: 460px;
+  background: #faf6f1;
+  border-radius: 29px;
+  overflow: hidden;
+  box-shadow: 0 12px 50px #0005;
+  animation: rise 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  background: linear-gradient(135deg, #171717, #0e0e0e);
+  position: relative;
+  min-height: 248px;
+  padding: 28px 28px 65px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 13px;
+  overflow: hidden;
+}
+.boba {
+  width: 66%;
+  max-width: 275px;
+  height: auto;
+  position: relative;
+  z-index: 1;
+}
+.panch {
+  width: 60%;
+  max-width: 248px;
+  height: auto;
+  position: relative;
+  z-index: 1;
+}
+.cup {
+  position: absolute;
+  width: 95px;
+  right: -2px;
+  bottom: 0;
+  transform: rotate(17deg);
+  color: #ad9182;
+  opacity: 0.85;
+}
+.wave {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 58px;
+}
+
+/* ---------- Content ---------- */
+.content {
+  padding: 5px 20px 24px;
+}
+.eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  color: #353535;
+  margin: 0 0 9px;
+}
+.name {
+  font-size: clamp(32px, 9vw, 44px);
+  font-weight: 700;
+  letter-spacing: -1.5px;
+  margin: 0 0 22px;
+  line-height: 1.05;
+  color: #151515;
+}
+
+.action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  border: 0;
+  border-radius: 17px;
+  padding: 17px 12px;
+  min-height: 60px;
+  font-size: 17px;
+  font-weight: 600;
+  color: #fff;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.15s, filter 0.15s;
+  -webkit-tap-highlight-color: transparent;
+}
+.action:active {
+  transform: scale(0.98);
+}
+.action:hover {
+  filter: brightness(1.12);
+}
+.action:focus-visible,
+.directions:focus-visible {
+  outline: 3px solid #ab54e7;
+  outline-offset: 4px;
+}
+.save {
+  background: #181818;
+}
+.wa {
+  background: #11753e;
+}
+.call {
+  margin-top: 12px;
+  background: transparent;
+  color: #181818;
+  box-shadow: inset 0 0 0 1.5px #cdbfb5;
+}
+.call .sep {
+  background: #cdbfb5;
+}
+
+.ico {
+  width: 25px;
+  height: 25px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.sep {
+  height: 29px;
+  width: 1px;
+  background: #ffffff55;
+}
+
+.notice {
+  font-size: 12px;
+  line-height: 1.45;
+  margin: 11px 2px 0;
+  color: #6e5847;
+}
+
+/* ---------- Address ---------- */
+.address {
+  background: #f1e9e0;
+  border-radius: 19px;
+  margin: 15px 0 19px;
+  padding: 18px 15px;
+  display: flex;
+  gap: 13px;
+  align-items: flex-start;
+}
+.pin {
+  color: #821e28;
+  margin-top: 3px;
+  width: 26px;
+  height: 26px;
+}
+.address section {
+  border-left: 1px solid #cdbfb5;
+  padding-left: 13px;
+  flex: 1;
+  min-width: 0;
+}
+.address h2 {
+  font-size: 19px;
+  font-weight: 700;
+  margin: 0 0 8px;
+  color: #151515;
+}
+.address p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #48443f;
+  margin: 0 0 12px;
+}
+.directions {
+  color: #821e28;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #68635e;
+  font-size: 12px;
+  margin-top: 23px;
+}
+.footer::before,
+.footer::after {
+  content: '';
+  height: 1px;
+  background: #bdb5ae;
+  flex: 1;
+  max-width: 48px;
+}
+
+@media (min-width: 600px) {
+  .page {
+    padding: 30px 12px;
+  }
+  .hero {
+    min-height: 275px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    animation: none;
+  }
+  .action {
+    transition: none;
+  }
+}
