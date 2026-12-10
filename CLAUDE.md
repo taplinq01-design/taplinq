@@ -48,6 +48,16 @@ Request looks like: *"Point r3 to <Google review link> for <business name>"*
 3. `npm run test:redirects`, then `git commit -am "Add cards r11-r20"` and `git push`.
 4. Give the user the new card URLs: `https://<production-domain>/r11`, etc.
 
+## Hosting (two hosts, one repo)
+
+- **Vercel** serves `taplinq-nu.vercel.app` (printed on cards r1-r10). Never remove it.
+- **Cloudflare Workers** (project `taplinq`, built with OpenNext from this same repo on every push to `main`)
+  serves `taplinq.in`. Print all new cards with `https://taplinq.in/rN`.
+- Config: `wrangler.jsonc`, `open-next.config.ts`. Local Cloudflare check: `npm run cf:preview`, then
+  `npm run test:live -- http://localhost:8787`.
+- After pushing a card change, verify both: `npm run test:live -- https://taplinq-nu.vercel.app` and
+  `npm run test:live -- https://taplinq.in`.
+
 ## Other config
 
 - WhatsApp number / message / city: `site.config.json` (`whatsappNumber` is digits with country code, e.g. `919876543210`).
