@@ -1,0 +1,301 @@
+/* /b3: Crave Crumbs business card. Layout follows /b1; colours follow their printed card (black, chocolate, caramel, cream). */
+
+.page {
+  min-height: 100svh;
+  background: #0d0907;
+  color: #1c120c;
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 16px 12px calc(16px + env(safe-area-inset-bottom));
+  line-height: 1.4;
+}
+
+.card {
+  width: 100%;
+  max-width: 460px;
+  background: #fbf5ec;
+  border-radius: 29px;
+  overflow: hidden;
+  box-shadow: 0 12px 50px #0007, 0 0 0 1.5px #e9d8bf33;
+  animation: rise 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  background: radial-gradient(120% 90% at 50% 20%, #1f1510, #0b0705 70%);
+  position: relative;
+  min-height: 262px;
+  padding: 34px 28px 70px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  overflow: hidden;
+}
+.dripTop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 46%;
+  height: 54px;
+  fill: #9a5420;
+  filter: drop-shadow(0 3px 0 #5c2f12);
+}
+.logo {
+  width: 52%;
+  max-width: 210px;
+  height: auto;
+  position: relative;
+  z-index: 1;
+  filter: drop-shadow(0 10px 22px #0009);
+  animation: pop 0.8s 0.15s cubic-bezier(0.2, 1.4, 0.4, 1) both;
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: scale(0.85) rotate(-6deg);
+  }
+}
+.tags {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 2px 0 0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.4px;
+  color: #f3e6d2;
+  position: relative;
+  z-index: 1;
+}
+.tags::before,
+.tags::after {
+  content: '';
+  width: 22px;
+  height: 1.5px;
+  background: #f3e6d2aa;
+}
+.tags b {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #e8902f;
+}
+.spark {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+}
+.spark i {
+  position: absolute;
+  left: 50%;
+  bottom: 50%;
+  width: 3.5px;
+  height: 13px;
+  margin-left: -1.75px;
+  border-radius: 3px;
+  background: #e8902f;
+  transform-origin: 50% 100%;
+}
+.spark i:nth-child(1) {
+  transform: rotate(-50deg) translateY(-6px);
+}
+.spark i:nth-child(2) {
+  transform: translateY(-6px);
+}
+.spark i:nth-child(3) {
+  transform: rotate(50deg) translateY(-6px);
+}
+.sparkL {
+  left: 22%;
+  top: 58px;
+  transform: rotate(-35deg);
+}
+.sparkR {
+  right: 18%;
+  top: 40px;
+  transform: rotate(30deg);
+}
+.wave {
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 100%;
+  height: 60px;
+}
+
+/* ---------- Content ---------- */
+.content {
+  padding: 5px 20px 24px;
+}
+.eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  color: #a2561c;
+  margin: 0 0 8px;
+}
+.name {
+  font-size: clamp(32px, 9vw, 44px);
+  font-weight: 700;
+  letter-spacing: -1.5px;
+  margin: 0 0 22px;
+  line-height: 1.05;
+  color: #1c120c;
+}
+
+.action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  border: 0;
+  border-radius: 17px;
+  padding: 17px 12px;
+  min-height: 60px;
+  font-size: 17px;
+  font-weight: 600;
+  color: #fff;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.15s, filter 0.15s;
+  -webkit-tap-highlight-color: transparent;
+}
+.action:active {
+  transform: scale(0.98);
+}
+.action:hover {
+  filter: brightness(1.1);
+}
+.action:focus-visible,
+.directions:focus-visible {
+  outline: 3px solid #e8902f;
+  outline-offset: 4px;
+}
+.menu {
+  background: linear-gradient(135deg, #c8772f, #8f4716);
+  color: #fff8ee;
+  box-shadow: 0 8px 22px #9a542055;
+}
+.save {
+  margin-top: 14px;
+  background: #1a110c;
+}
+.wa {
+  background: #11753e;
+}
+.call {
+  margin-top: 12px;
+  background: transparent;
+  color: #1a110c;
+  box-shadow: inset 0 0 0 1.5px #d8c3a8;
+}
+.call .sep {
+  background: #d8c3a8;
+}
+
+.ico {
+  width: 25px;
+  height: 25px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.sep {
+  height: 29px;
+  width: 1px;
+  background: #ffffff55;
+}
+
+.notice {
+  font-size: 12px;
+  line-height: 1.45;
+  margin: 10px 2px 0;
+  color: #7a5a40;
+}
+
+/* ---------- Address ---------- */
+.address {
+  background: #f3e6d4;
+  border-radius: 19px;
+  margin: 15px 0 19px;
+  padding: 18px 15px;
+  display: flex;
+  gap: 13px;
+  align-items: flex-start;
+}
+.pin {
+  color: #a2561c;
+  margin-top: 3px;
+  width: 26px;
+  height: 26px;
+}
+.address section {
+  border-left: 1px solid #d8c3a8;
+  padding-left: 13px;
+  flex: 1;
+  min-width: 0;
+}
+.address h2 {
+  font-size: 19px;
+  font-weight: 700;
+  margin: 0 0 8px;
+  color: #1c120c;
+}
+.address p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #4d4038;
+  margin: 0 0 12px;
+}
+.directions {
+  color: #a2561c;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #7a6a5e;
+  font-size: 12px;
+  margin-top: 23px;
+}
+.footer::before,
+.footer::after {
+  content: '';
+  height: 1px;
+  background: #cdbba8;
+  flex: 1;
+  max-width: 48px;
+}
+
+@media (min-width: 600px) {
+  .page {
+    padding: 30px 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .logo {
+    animation: none;
+  }
+  .action {
+    transition: none;
+  }
+}
