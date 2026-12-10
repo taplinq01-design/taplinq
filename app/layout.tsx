@@ -26,9 +26,8 @@ const griffiths = localFont({
   variable: '--font-accent',
 });
 
-const siteUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
-  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-  : 'http://localhost:3000';
+// Main domain for share previews (og:image etc.). Pages on the old Vercel host forward here anyway.
+const siteUrl = 'https://taplinq.in';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

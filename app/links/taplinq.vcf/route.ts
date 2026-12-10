@@ -13,7 +13,7 @@ const VCARD = [
   'ORG:Taplinq',
   'X-ABShowAs:COMPANY',
   'TEL;TYPE=CELL,VOICE:+918850883465',
-  'URL:https://taplinq-nu.vercel.app',
+  'URL:https://taplinq.in',
   'ADR;TYPE=WORK:;;;Mumbai;Maharashtra;;India',
   'NOTE:NFC + QR tap cards: Google review cards\\, social media cards\\, metal and PVC NFC business cards.',
   'END:VCARD',
