@@ -104,9 +104,22 @@ async function main() {
     }
   }
 
+  // The old Vercel host serves only r1-r10; everything else is a 302 to taplinq.in (see proxy.ts).
+  const legacy = new URL(baseUrl).hostname === 'taplinq-nu.vercel.app';
+  const forwarded = async (p) => {
+    const res = await get(p);
+    const loc = res.headers.get('location') ?? '';
+    check(res.status === 302 && loc === `https://taplinq.in${p}`, `${p} -> 302 https://taplinq.in${p}`, `got ${res.status} "${loc}"`);
+  };
+
   const ids = Object.keys(cards).sort((a, b) => parseInt(a.slice(1)) - parseInt(b.slice(1)));
   for (const id of ids) {
     const n = id.slice(1);
+    if (legacy && parseInt(n, 10) > 10) {
+      for (const v of [`/r${n}`, `/R${n}/`]) await forwarded(v);
+      console.log(`  ${id.padEnd(5)} -> forwarded to taplinq.in`);
+      continue;
+    }
     const dest = cards[id]?.destination;
     const expected = isUrl(dest) ? dest : 'coming-soon';
     const variants = [`/r${n}`, `/R${n}`, `/r${n}/`, `/r0${n}`, `/R00${n}/`];
@@ -115,11 +128,17 @@ async function main() {
     console.log(`  ${id.padEnd(5)} -> ${label}`);
   }
 
+  if (legacy) {
+    for (const p of ['/r99999', '/', '/menu', '/this-page-does-not-exist']) await forwarded(p);
+    const res = await get('/coming-soon');
+    check(res.status === 200, '/coming-soon -> 200', `got ${res.status}`);
+  }
+
   // Unknown card
-  await testCardPath('/r99999', 'r99999', 'coming-soon');
+  if (!legacy) await testCardPath('/r99999', 'r99999', 'coming-soon');
 
   // Pages
-  for (const [p, status] of [
+  if (!legacy) for (const [p, status] of [
     ['/', 200],
     ['/coming-soon', 200],
     ['/this-page-does-not-exist', 404],
