@@ -1,0 +1,14 @@
+// Cloudflare Workers config: serves the same site on taplinq.in (Vercel keeps serving taplinq-nu.vercel.app).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "taplinq",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "taplinq" }],
+  "observability": { "enabled": true }
+}
