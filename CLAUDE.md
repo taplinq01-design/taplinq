@@ -51,6 +51,9 @@ Request looks like: *"Point r3 to <Google review link> for <business name>"*
 ## Hosting (two hosts, one repo)
 
 - **Vercel** serves `taplinq-nu.vercel.app` (printed on cards r1-r10). Never remove it.
+  On that host `proxy.ts` serves only r1-r10, `/coming-soon` and static files; every other path
+  (pages, r11+) gets a 302 to the same path on `https://taplinq.in`. To undo, delete the
+  `legacy` lines in `proxy.ts`. Never make that forward a 301/308.
 - **Cloudflare Workers** (project `taplinq`, built with OpenNext from this same repo on every push to `main`)
   serves `taplinq.in`. Print all new cards with `https://taplinq.in/rN`.
 - Config: `wrangler.jsonc`, `open-next.config.ts`. Local Cloudflare check: `npm run cf:preview`, then
