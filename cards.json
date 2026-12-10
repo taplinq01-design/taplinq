@@ -8,5 +8,8 @@
   "r7": { "destination": null, "business": null, "assignedOn": null },
   "r8": { "destination": null, "business": null, "assignedOn": null },
   "r9": { "destination": null, "business": null, "assignedOn": null },
-  "r10": { "destination": null, "business": null, "assignedOn": null }
+  "r10": { "destination": null, "business": null, "assignedOn": null },
+  "r11": { "destination": "https://search.google.com/local/writereview?placeid=ChIJffKHtf3P5zsReeY28FWxOh4", "business": "Nilo", "assignedOn": "2026-12-10" },
+  "r12": { "destination": "https://search.google.com/local/writereview?placeid=ChIJoRvYuqbP5zsRWSn6DiVeKek", "business": "Level Up Gaming", "assignedOn": "2026-12-10" },
+  "r13": { "destination": "https://search.google.com/local/writereview?placeid=ChIJt7KDQbXP5zsRrd_lLyH62fM", "business": "Waffle 01", "assignedOn": "2026-12-10" }
 }
