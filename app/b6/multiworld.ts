@@ -21,7 +21,7 @@ export function multiworldVcard() {
     `TEL;TYPE=WORK,VOICE:${MULTIWORLD.phone}`,
     `URL:${MULTIWORLD.channel}`,
     'ADR;TYPE=WORK:;;Tyre House-1\\, Alibhai Premji Road\\, above Mumbai Dakshin Bar and Kitchen;Grant Road\\, Mumbai;Maharashtra;400007;India',
-    'NOTE:Laptops & computers\\, Grant Road',
+    'NOTE:Refurbished laptops\\, Grant Road',
     'END:VCARD',
     '',
   ].join('\r\n');

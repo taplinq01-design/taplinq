@@ -5,11 +5,11 @@ import { MULTIWORLD } from './multiworld';
 /* /b6: MULTIWORLD (Grant Road) business card. Opened by tapping / scanning their NFC + QR card. Details in ./multiworld.ts */
 
 export const metadata: Metadata = {
-  title: { absolute: 'MULTIWORLD | Laptops & Computers, Grant Road' },
+  title: { absolute: 'MULTIWORLD | Refurbished Laptops, Grant Road' },
   description: 'MULTIWORLD, Grant Road, Mumbai. WhatsApp channel, save contact, WhatsApp chat, call and directions.',
   robots: { index: false },
 };
-export const viewport: Viewport = { themeColor: '#0e0f13', colorScheme: 'dark' };
+export const viewport: Viewport = { themeColor: '#080d1f', colorScheme: 'dark' };
 
 export default function Page() {
   const wa = MULTIWORLD.phone.replace(/\D/g, '');
@@ -22,11 +22,11 @@ export default function Page() {
             MULTI<span>WORLD</span>
           </h1>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className={s.laptop} src="/b6/laptop.webp" alt="" width={850} height={670} />
+          <img className={s.laptop} src="/b6/laptop.webp" alt="" width={900} height={723} />
         </header>
 
         <div className={s.content}>
-          <p className={s.sub}>Laptops &amp; Computers</p>
+          <p className={s.sub}>Refurbished Laptops</p>
 
           <a className={`${s.action} ${s.save}`} href={MULTIWORLD.vcfPath} type="text/vcard">
             <svg className={s.ico} viewBox="0 0 24 24" aria-hidden="true">
@@ -53,7 +53,7 @@ export default function Page() {
               <path d="M7 17 17 7M9 7h8v8" />
             </svg>
           </a>
-          <p className={s.notice}>Get new arrivals and offers straight on WhatsApp.</p>
+          <p className={s.notice}>Get new laptop arrivals and offers straight on WhatsApp.</p>
 
           <div className={s.address}>
             <svg className={`${s.ico} ${s.pin}`} viewBox="0 0 24 24" aria-hidden="true">
