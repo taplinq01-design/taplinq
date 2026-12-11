@@ -57,6 +57,15 @@
 .name span {
   display: block;
 }
+.owner {
+  position: relative;
+  z-index: 1;
+  margin: 12px 0 0;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 5px;
+  color: #f2f5ff;
+}
 .laptop {
   display: block;
   width: 100%;

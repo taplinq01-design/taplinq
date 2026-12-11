@@ -21,6 +21,7 @@ export default function Page() {
           <h1 className={s.name}>
             MULTI<span>WORLD</span>
           </h1>
+          <p className={s.owner}>JITU JAIN</p>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img className={s.laptop} src="/b6/laptop.webp" alt="" width={900} height={723} />
         </header>

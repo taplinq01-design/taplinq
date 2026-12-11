@@ -2,6 +2,7 @@
 
 export const MULTIWORLD = {
   name: 'MULTIWORLD',
+  owner: 'Jitu Jain',
   /** E.164 */
   phone: '+919769228850',
   address: 'Tyre House-1, Alibhai Premji Road, above Mumbai Dakshin Bar and Kitchen, Grant Road, Mumbai – 400 007.',
@@ -15,8 +16,8 @@ export function multiworldVcard() {
   return [
     'BEGIN:VCARD',
     'VERSION:3.0',
-    'N:;MULTIWORLD;;;',
-    'FN:MULTIWORLD',
+    'N:Jain;Jitu;;;',
+    'FN:Jitu Jain (MULTIWORLD)',
     'ORG:MULTIWORLD',
     `TEL;TYPE=WORK,VOICE:${MULTIWORLD.phone}`,
     `URL:${MULTIWORLD.channel}`,
