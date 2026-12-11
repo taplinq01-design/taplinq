@@ -1,0 +1,28 @@
+/* MULTIWORLD (/b6) details. Address and phone as supplied by the owner. */
+
+export const MULTIWORLD = {
+  name: 'MULTIWORLD',
+  /** E.164 */
+  phone: '+919769228850',
+  address: 'Tyre House-1, Alibhai Premji Road, above Mumbai Dakshin Bar and Kitchen, Grant Road, Mumbai – 400 007.',
+  maps: 'https://maps.app.goo.gl/pbqkwT9TRoYHhcKC9',
+  channel: 'https://whatsapp.com/channel/0029Vb7Yys14yltMni5OMs1r',
+  vcfPath: '/b6/multiworld.vcf',
+};
+
+/** vCard 3.0 text for the "Save Contact" button. */
+export function multiworldVcard() {
+  return [
+    'BEGIN:VCARD',
+    'VERSION:3.0',
+    'N:;MULTIWORLD;;;',
+    'FN:MULTIWORLD',
+    'ORG:MULTIWORLD',
+    `TEL;TYPE=WORK,VOICE:${MULTIWORLD.phone}`,
+    `URL:${MULTIWORLD.channel}`,
+    'ADR;TYPE=WORK:;;Tyre House-1\\, Alibhai Premji Road\\, above Mumbai Dakshin Bar and Kitchen;Grant Road\\, Mumbai;Maharashtra;400007;India',
+    'NOTE:Laptops & computers\\, Grant Road',
+    'END:VCARD',
+    '',
+  ].join('\r\n');
+}
