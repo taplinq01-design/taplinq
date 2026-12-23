@@ -4,7 +4,7 @@ export const DOSA = {
   name: 'Dosa Corner',
   /** E.164 */
   phone: '+917021612334',
-  address: '20/22, Khara Tank Rd, Bohri Mohalla, Bhendi Bazaar, Byculla, Mumbai – 400 003.',
+  address: 'Shop No. 50A, D Block, SBUT Transit, Khara Tank Road, near Taj Ice Cream, Mumbai – 400 003.',
   /** Google Maps listing (place id from the review link) */
   maps: 'https://www.google.com/maps/place/?q=place_id:ChIJIUnqfz7O5zsRxu1-IGb08uo',
   review: 'https://search.google.com/local/writereview?placeid=ChIJIUnqfz7O5zsRxu1-IGb08uo',
