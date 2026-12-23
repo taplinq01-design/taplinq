@@ -13,5 +13,6 @@
   "r12": { "destination": "https://search.google.com/local/writereview?placeid=ChIJoRvYuqbP5zsRWSn6DiVeKek", "business": "Level Up Gaming", "assignedOn": "2026-12-10" },
   "r13": { "destination": "https://search.google.com/local/writereview?placeid=ChIJt7KDQbXP5zsRrd_lLyH62fM", "business": "Waffle 01", "assignedOn": "2026-12-10" },
   "r14": { "destination": "https://search.google.com/local/writereview?placeid=ChIJW7wpbBrP5zsRUvnPkjAIpsA", "business": "One More Plate, Chinchpokli", "assignedOn": "2026-12-23" },
-  "r15": { "destination": "https://taplinq.in/dosa-corner", "business": "Dosa Corner, Bohri Mohalla (NFC card page)", "assignedOn": "2026-12-23" }
+  "r15": { "destination": "https://taplinq.in/dosa-corner", "business": "Dosa Corner, Bohri Mohalla (NFC card page)", "assignedOn": "2026-12-23" },
+  "r16": { "destination": "https://taplinq.in/pizza-studio-sobo", "business": "Pizza Studio SOBO, Charni Road (NFC card page)", "assignedOn": "2026-12-23" }
 }
