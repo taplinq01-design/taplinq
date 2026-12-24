@@ -1,8 +1,8 @@
 import type { Metadata, Viewport } from 'next';
-import s from './b8.module.css';
+import s from './travel.module.css';
 
 /*
- * /b8: Hiralal Jain, Travel Agency (buses). Opened by scanning the QR on his business card.
+ * /travel-agency: Hiralal Jain, Travel Agency (buses). Opened by scanning the QR on his business card.
  * Contact buttons (call, WhatsApp, save contact, ...) will be added once the details are supplied.
  */
 
