@@ -6,7 +6,7 @@ export const PIZZA = {
   phone: '+919082900854',
   address: 'Charni Road East, Khetwadi, Girgaon, Mumbai – 400 004.',
   /** Google Maps listing (place id from the review link) */
-  maps: 'https://www.google.com/maps/place/?q=place_id:ChIJ2_J0GADP5zsR6YmXdKnDfZA',
+  maps: 'https://www.google.com/maps/dir/?api=1&destination=Pizza%20Studio%20SOBO%20Charni%20Road%20Mumbai&destination_place_id=ChIJ2_J0GADP5zsR6YmXdKnDfZA',
   review: 'https://search.google.com/local/writereview?placeid=ChIJ2_J0GADP5zsR6YmXdKnDfZA',
   instagram: 'https://www.instagram.com/pizza_studio_sobo',
   /** Static file in /public/pizza-studio-sobo. Replace the file to update the menu. */
