@@ -74,16 +74,31 @@ export default function Page() {
           </a>
           <p className={s.notice}>Open the contact file, then choose Create New Contact or Add to Contacts.</p>
 
+          <a className={`${s.action} ${s.pay}`} href={PIZZA.paymentQr} download="Pizza-Studio-SOBO-Payment-QR.jpg">
+            <svg className={s.ico} viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="3" width="7" height="7" rx="1" />
+              <rect x="14" y="3" width="7" height="7" rx="1" />
+              <rect x="3" y="14" width="7" height="7" rx="1" />
+              <path d="M14 14h3v3h-3zM20 14v1M14 20h1M17 20h4v-2" />
+            </svg>
+            <span className={s.sep} />
+            Download Payment QR
+            <svg className={s.ico} viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" />
+            </svg>
+          </a>
+          <p className={s.notice}>Saves our UPI QR to your phone. Open it in any payment app to pay.</p>
+
           <div className={s.address}>
             <svg className={`${s.ico} ${s.pin}`} viewBox="0 0 24 24" aria-hidden="true">
               <path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z" />
               <circle cx="12" cy="10" r="2.5" />
             </svg>
             <section>
-              <h2>Visit Us</h2>
+              <h2>Bookmark us for your next visit</h2>
               <p>{PIZZA.address}</p>
               <a className={s.directions} href={PIZZA.maps} target="_blank" rel="noopener noreferrer">
-                Get Directions ↗
+                Open in Google Maps ↗
               </a>
             </section>
           </div>

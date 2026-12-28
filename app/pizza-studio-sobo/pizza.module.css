@@ -122,6 +122,15 @@
   margin-top: 12px;
   background: #0f1c38;
 }
+.pay {
+  margin-top: 14px;
+  background: #ffe22e;
+  color: #0b2a5b;
+  box-shadow: 0 8px 22px #ffe22e66;
+}
+.pay .sep {
+  background: #0b2a5b55;
+}
 .wa {
   background: #11753e;
 }
