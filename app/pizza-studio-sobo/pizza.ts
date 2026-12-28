@@ -10,6 +10,8 @@ export const PIZZA = {
   review: 'https://search.google.com/local/writereview?placeid=ChIJ2_J0GADP5zsR6YmXdKnDfZA',
   instagram: 'https://www.instagram.com/pizza_studio_sobo',
   /** Static file in /public/pizza-studio-sobo. Replace the file to update the menu. */
+  /** Interactive digital menu (chef photo, then accordion menu). Data in ./menu/menu-data.ts */
+  menuPage: '/pizza-studio-sobo/menu',
   menuPdf: '/pizza-studio-sobo/pizza-studio-menu.pdf',
   vcfPath: '/pizza-studio-sobo/pizza-studio-sobo.vcf',
 };

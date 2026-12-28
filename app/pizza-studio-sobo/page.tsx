@@ -29,7 +29,7 @@ export default function Page() {
           <p className={s.eyebrow}>BY HAQ_SE_CHEF</p>
           <h1 className={s.name}>Pizza Studio SOBO</h1>
 
-          <a className={`${s.action} ${s.menu}`} href={PIZZA.menuPdf} target="_blank" rel="noopener">
+          <a className={`${s.action} ${s.menu}`} href={PIZZA.menuPage}>
             <svg className={s.ico} viewBox="0 0 24 24" aria-hidden="true">
               <path d="M5 3h10l4 4v14H5z" />
               <path d="M15 3v4h4M8.5 11h7M8.5 14.5h7M8.5 18h4" />
@@ -37,10 +37,10 @@ export default function Page() {
             <span className={s.sep} />
             View Menu
             <svg className={s.ico} viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M7 17 17 7M9 7h8v8" />
+              <path d="M5 12h14M13 6l6 6-6 6" />
             </svg>
           </a>
-          <p className={s.notice}>Opens our full menu (PDF) with prices.</p>
+          <p className={s.notice}>Opens our digital menu with prices.</p>
 
           <a className={`${s.action} ${s.review}`} href={PIZZA.review} target="_blank" rel="noopener noreferrer">
             <svg className={s.ico} viewBox="0 0 24 24" aria-hidden="true">
