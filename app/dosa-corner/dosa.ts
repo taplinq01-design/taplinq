@@ -6,7 +6,7 @@ export const DOSA = {
   phone: '+917021612334',
   address: 'Shop No. 50A, D Block, SBUT Transit, Khara Tank Road, near Taj Ice Cream, Mumbai – 400 003.',
   /** Google Maps listing (place id from the review link) */
-  maps: 'https://www.google.com/maps/place/?q=place_id:ChIJIUnqfz7O5zsRxu1-IGb08uo',
+  maps: 'https://www.google.com/maps/dir/?api=1&destination=Dosa%20Corner%20Bohri%20Mohalla%20Mumbai&destination_place_id=ChIJIUnqfz7O5zsRxu1-IGb08uo',
   review: 'https://search.google.com/local/writereview?placeid=ChIJIUnqfz7O5zsRxu1-IGb08uo',
   /** Add the Instagram profile link here and a button appears on the page. Leave empty to hide it. */
   instagram: '',
