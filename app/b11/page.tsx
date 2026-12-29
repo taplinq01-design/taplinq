@@ -5,8 +5,8 @@ import { MINDWORK } from './sandeep';
 /* /b11: MINDWORK TECHNOLOGIES business card of Sandeep Jain (Proprietor). Opened by tapping / scanning the NFC + QR card. Details in ./sandeep.ts */
 
 export const metadata: Metadata = {
-  title: { absolute: 'Sandeep Jain | MINDWORK TECHNOLOGIES, Refurbished Laptops' },
-  description: 'MINDWORK TECHNOLOGIES, refurbished laptops. WhatsApp channel, save contact, WhatsApp chat and call.',
+  title: { absolute: 'Sandeep Jain | MINDWORK TECHNOLOGIES, Laptops, Battery & Adapters' },
+  description: 'MINDWORK TECHNOLOGIES: laptops, battery, adapters, cables and antivirus. WhatsApp channel, save contact, WhatsApp chat and call.',
   robots: { index: false },
 };
 export const viewport: Viewport = { themeColor: '#080d1f', colorScheme: 'dark' };
@@ -23,11 +23,25 @@ export default function Page() {
           <p className={s.role}>PROPRIETOR</p>
           <p className={s.owner}>SANDEEP JAIN</p>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className={s.laptop} src="/b11/laptop.webp" alt="Laptop" width={900} height={744} />
+          <img className={s.laptop} src="/b11/products.webp" alt="Laptop, laptop battery and AC adapter" width={1000} height={729} />
         </header>
 
         <div className={s.content}>
-          <p className={s.sub}>Refurbished Laptops</p>
+          <p className={s.sub}>Laptops, Battery &amp; Adapters</p>
+          <ul className={s.extras}>
+            <li>
+              <svg className={s.ico} viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 8V3h6v5M5 8h10v5a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2zM10 15v2a4 4 0 0 0 8 0v-3" />
+              </svg>
+              Cables
+            </li>
+            <li>
+              <svg className={s.ico} viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2.5 20 5.5v6c0 5-3.4 8.4-8 10-4.6-1.6-8-5-8-10v-6zM8.5 12l2.5 2.5 4.5-5" />
+              </svg>
+              Antivirus
+            </li>
+          </ul>
 
           <a className={`${s.action} ${s.save}`} href={MINDWORK.vcfPath} type="text/vcard">
             <svg className={s.ico} viewBox="0 0 24 24" aria-hidden="true">
@@ -54,7 +68,7 @@ export default function Page() {
               <path d="M7 17 17 7M9 7h8v8" />
             </svg>
           </a>
-          <p className={s.notice}>Get new laptop arrivals and offers straight on WhatsApp.</p>
+          <p className={s.notice}>Get new arrivals and offers straight on WhatsApp.</p>
 
           <a className={`${s.action} ${s.wa}`} href={`https://wa.me/${wa}`} target="_blank" rel="noopener noreferrer">
             <svg className={s.ico} viewBox="0 0 24 24" aria-hidden="true">

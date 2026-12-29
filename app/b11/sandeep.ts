@@ -20,7 +20,7 @@ export function mindworkVcard() {
     'TITLE:Proprietor',
     `TEL;TYPE=WORK,VOICE:${MINDWORK.phone}`,
     `URL:${MINDWORK.channel}`,
-    'NOTE:Refurbished laptops',
+    'NOTE:Laptops\\, battery\\, adapters\\, cables\\, antivirus',
     'END:VCARD',
     '',
   ].join('\r\n');
