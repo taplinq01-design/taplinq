@@ -5,7 +5,7 @@ import { MULTIWORLD } from './sales';
 /* /b10: MULTIWORLD sales executive business card, without a person's name. Opened by tapping / scanning the NFC + QR card. Details in ./sales.ts */
 
 export const metadata: Metadata = {
-  title: { absolute: 'MULTIWORLD Sales Executive | Refurbished Laptops' },
+  title: { absolute: 'MULTIWORLD Sales Executive | Laptop Battery & Adapter' },
   description: 'MULTIWORLD, Grant Road, Mumbai. WhatsApp channel, save contact, WhatsApp chat, call and directions.',
   robots: { index: false },
 };
@@ -21,11 +21,11 @@ export default function Page() {
           <h1 className={s.name}>MULTIWORLD</h1>
           <p className={s.role}>SALES EXECUTIVE</p>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className={s.laptop} src="/b10/laptop.webp" alt="Laptop" width={900} height={744} />
+          <img className={s.laptop} src="/b10/battery-adapter.webp" alt="HAZE laptop battery and AC adapter" width={900} height={612} />
         </header>
 
         <div className={s.content}>
-          <p className={s.sub}>Refurbished Laptops</p>
+          <p className={s.sub}>Laptop Battery &amp; Adapter</p>
 
           <a className={`${s.action} ${s.save}`} href={MULTIWORLD.vcfPath} type="text/vcard">
             <svg className={s.ico} viewBox="0 0 24 24" aria-hidden="true">
@@ -52,7 +52,7 @@ export default function Page() {
               <path d="M7 17 17 7M9 7h8v8" />
             </svg>
           </a>
-          <p className={s.notice}>Get new laptop arrivals and offers straight on WhatsApp.</p>
+          <p className={s.notice}>Get new arrivals and offers straight on WhatsApp.</p>
 
           <div className={s.address}>
             <svg className={`${s.ico} ${s.pin}`} viewBox="0 0 24 24" aria-hidden="true">
