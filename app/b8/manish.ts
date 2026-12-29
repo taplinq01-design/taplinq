@@ -1,0 +1,29 @@
+/* MULTIWORLD card for Manish Jain (/b8). Printed on the card's QR: https://taplinq.in/b8 */
+
+export const MULTIWORLD = {
+  name: 'MULTIWORLD',
+  owner: 'Manish Jain',
+  /** E.164 */
+  phone: '+919930038093',
+  address: 'Tyre House-1, Alibhai Premji Road, above Mumbai Dakshin Bar and Kitchen, Grant Road, Mumbai – 400 007.',
+  maps: 'https://maps.app.goo.gl/pbqkwT9TRoYHhcKC9',
+  channel: 'https://whatsapp.com/channel/0029Vb7Yys14yltMni5OMs1r',
+  vcfPath: '/b8/manish.vcf',
+};
+
+/** vCard 3.0 text for the "Save Contact" button. */
+export function multiworldVcard() {
+  return [
+    'BEGIN:VCARD',
+    'VERSION:3.0',
+    'N:Jain;Manish;;;',
+    'FN:Manish Jain (MULTIWORLD)',
+    'ORG:MULTIWORLD',
+    `TEL;TYPE=WORK,VOICE:${MULTIWORLD.phone}`,
+    `URL:${MULTIWORLD.channel}`,
+    'ADR;TYPE=WORK:;;Tyre House-1\\, Alibhai Premji Road\\, above Mumbai Dakshin Bar and Kitchen;Grant Road\\, Mumbai;Maharashtra;400007;India',
+    'NOTE:Refurbished laptops\\, Grant Road',
+    'END:VCARD',
+    '',
+  ].join('\r\n');
+}
