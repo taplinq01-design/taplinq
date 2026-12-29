@@ -1,4 +1,4 @@
-/* MINDWORK TECHNOLOGIES cards. Printed QR codes: taplinq.in/b11 (Sandeep Jain), /b12 (Suresh), /b13 (Ankit). */
+/* MINDWORK TECHNOLOGIES cards. Printed QR codes: taplinq.in/b11 (Sandeep Jain), /b12 (Suresh Dewasi), /b13 (Ankit). */
 
 export type MindworkPerson = {
   name: string;
@@ -26,11 +26,11 @@ export const SANDEEP: MindworkPerson = {
 };
 
 export const SURESH: MindworkPerson = {
-  name: 'Suresh',
+  name: 'Suresh Dewasi',
   role: 'Sales Executive',
-  phone: '+919867073616',
+  phone: '+919950875295',
   vcfPath: '/b12/suresh.vcf',
-  vcardName: ';Suresh;;;',
+  vcardName: 'Dewasi;Suresh;;;',
 };
 
 export const ANKIT: MindworkPerson = {

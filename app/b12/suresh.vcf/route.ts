@@ -6,5 +6,5 @@ import { SURESH, mindworkVcard } from '../../b11/mindwork';
 export const dynamic = 'force-static';
 
 export function GET() {
-  return vcardResponse(mindworkVcard(SURESH), 'Suresh_MINDWORK_TECHNOLOGIES.vcf');
+  return vcardResponse(mindworkVcard(SURESH), 'Suresh_Dewasi_MINDWORK_TECHNOLOGIES.vcf');
 }
