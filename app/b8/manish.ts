@@ -4,7 +4,7 @@ export const MULTIWORLD = {
   name: 'MULTIWORLD',
   owner: 'Manish Jain',
   /** E.164 */
-  phone: '+919930038093',
+  phone: '+917208338093',
   address: 'Tyre House-1, Alibhai Premji Road, above Mumbai Dakshin Bar and Kitchen, Grant Road, Mumbai – 400 007.',
   maps: 'https://maps.app.goo.gl/pbqkwT9TRoYHhcKC9',
   channel: 'https://whatsapp.com/channel/0029Vb7Yys14yltMni5OMs1r',
